@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /gracias/
+Sitemap: https://dialogandoconelespejo.com/sitemap.xml

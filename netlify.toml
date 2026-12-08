@@ -1,0 +1,9 @@
+# Netlify: publica la carpeta site/ tal cual (HTML estático, sin compilación)
+[build]
+  publish = "site"
+  command = ""
+
+[[headers]]
+  for = "/img/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
